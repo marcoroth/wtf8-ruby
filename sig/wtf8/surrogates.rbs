@@ -1,0 +1,32 @@
+# Generated from lib/wtf8/surrogates.rb with RBS::Inline
+
+module WTF8
+  module Surrogates
+    RANGE: untyped
+
+    LEAD_RANGE: untyped
+
+    TRAIL_RANGE: untyped
+
+    PREFIX_BYTE: ::Integer
+
+    LEAD_SECOND_BYTE: untyped
+
+    TRAIL_SECOND_BYTE: untyped
+
+    # : (Integer) -> bool
+    def self.surrogate?: (Integer) -> bool
+
+    # : (Integer) -> bool
+    def self.lead?: (Integer) -> bool
+
+    # : (Integer) -> bool
+    def self.trail?: (Integer) -> bool
+
+    # : (Integer, Integer) -> Integer
+    def self.combine: (Integer, Integer) -> Integer
+
+    # : (Integer) -> Array[Integer]
+    def self.split: (Integer) -> Array[Integer]
+  end
+end

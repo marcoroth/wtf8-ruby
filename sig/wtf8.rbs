@@ -1,0 +1,30 @@
+# Generated from lib/wtf8.rb with RBS::Inline
+
+module WTF8
+  # : (::String) -> WTF8::String
+  def self.from_utf8: (::String) -> WTF8::String
+
+  # : (Array[Integer]) -> WTF8::String
+  def self.from_utf16: (Array[Integer]) -> WTF8::String
+
+  # : (::String) -> WTF8::String
+  def self.from_utf16le: (::String) -> WTF8::String
+
+  # : (::String) -> WTF8::String
+  def self.from_utf16be: (::String) -> WTF8::String
+
+  # : (Array[Integer]) -> WTF8::String
+  def self.from_code_points: (Array[Integer]) -> WTF8::String
+
+  # : (::String, ?strict: bool) -> WTF8::String
+  def self.from_cesu8: (::String, ?strict: bool) -> WTF8::String
+
+  # : (::String, ?strict: bool) -> WTF8::String
+  def self.from_modified_utf8: (::String, ?strict: bool) -> WTF8::String
+
+  # : (::String) -> WTF8::String
+  def self.from_wtf8: (::String) -> WTF8::String
+
+  # : (::String) -> bool
+  def self.valid?: (::String) -> bool
+end

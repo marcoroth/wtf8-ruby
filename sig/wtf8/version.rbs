@@ -1,0 +1,5 @@
+# Generated from lib/wtf8/version.rb with RBS::Inline
+
+module WTF8
+  VERSION: ::String
+end

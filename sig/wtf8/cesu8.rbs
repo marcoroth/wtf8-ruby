@@ -1,0 +1,11 @@
+# Generated from lib/wtf8/cesu8.rb with RBS::Inline
+
+module WTF8
+  module CESU8
+    # : (::String) -> ::String
+    def self.encode: (::String) -> ::String
+
+    # : (::String, ?strict: bool) -> ::String
+    def self.decode: (::String, ?strict: bool) -> ::String
+  end
+end

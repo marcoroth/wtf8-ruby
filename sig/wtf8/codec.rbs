@@ -1,0 +1,57 @@
+# Generated from lib/wtf8/codec.rb with RBS::Inline
+
+module WTF8
+  module Codec
+    MAX_CODE_POINT: ::Integer
+
+    REPLACEMENT_CHARACTER: ::String
+
+    # : (::String) -> Array[Integer]
+    def self.decode: (::String) -> Array[Integer]
+
+    # : (::String) -> Array[Integer]
+    def self.unpack: (::String) -> Array[Integer]
+
+    # : (Array[Integer]) -> ::String
+    def self.encode: (Array[Integer]) -> ::String
+
+    # : (::String) -> bool
+    def self.valid?: (::String) -> bool
+
+    # : (::String) -> bool
+    def self.well_formed?: (::String) -> bool
+
+    # : (::String) -> ::String
+    def self.from_utf8: (::String) -> ::String
+
+    # : (::String, ?replacement: ::String) -> ::String
+    def self.to_utf8: (::String, ?replacement: ::String) -> ::String
+
+    # : (Array[Integer]) -> ::String
+    def self.from_utf16: (Array[Integer]) -> ::String
+
+    # : (::String) -> Array[Integer]
+    def self.to_utf16: (::String) -> Array[Integer]
+
+    # : (::String) -> ::String
+    def self.from_utf16le: (::String) -> ::String
+
+    # : (::String) -> ::String
+    def self.from_utf16be: (::String) -> ::String
+
+    # : (::String) -> ::String
+    def self.to_utf16le: (::String) -> ::String
+
+    # : (::String) -> ::String
+    def self.to_utf16be: (::String) -> ::String
+
+    # : (::String, ::String) -> ::String
+    def self.concat: (::String, ::String) -> ::String
+
+    # : (::String) -> bool
+    def self.ends_with_lead_surrogate?: (::String) -> bool
+
+    # : (::String) -> bool
+    def self.starts_with_trail_surrogate?: (::String) -> bool
+  end
+end

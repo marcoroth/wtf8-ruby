@@ -1,0 +1,12 @@
+# Generated from lib/wtf8/errors.rb with RBS::Inline
+
+module WTF8
+  class Error < StandardError
+  end
+
+  class InvalidByteSequenceError < Error
+  end
+
+  class InvalidCodePointError < Error
+  end
+end

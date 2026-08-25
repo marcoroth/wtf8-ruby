@@ -1,0 +1,107 @@
+# Generated from lib/wtf8/string.rb with RBS::Inline
+
+module WTF8
+  class String
+    include Comparable
+
+    # : (::String) -> WTF8::String
+    def self.from_utf8: (::String) -> WTF8::String
+
+    # : (Array[Integer]) -> WTF8::String
+    def self.from_utf16: (Array[Integer]) -> WTF8::String
+
+    # : (::String) -> WTF8::String
+    def self.from_utf16le: (::String) -> WTF8::String
+
+    # : (::String) -> WTF8::String
+    def self.from_utf16be: (::String) -> WTF8::String
+
+    # : (Array[Integer]) -> WTF8::String
+    def self.from_code_points: (Array[Integer]) -> WTF8::String
+
+    # : (::String, ?strict: bool) -> WTF8::String
+    def self.from_cesu8: (::String, ?strict: bool) -> WTF8::String
+
+    # : (::String, ?strict: bool) -> WTF8::String
+    def self.from_modified_utf8: (::String, ?strict: bool) -> WTF8::String
+
+    attr_reader raw: ::String
+
+    attr_reader code_points: Array[Integer]
+
+    # : (::String) -> void
+    def initialize: (::String) -> void
+
+    # : () -> Integer
+    def length: () -> Integer
+
+    alias size length
+
+    # : () -> Integer
+    def bytesize: () -> Integer
+
+    # : () -> bool
+    def empty?: () -> bool
+
+    # : () -> bool
+    def well_formed?: () -> bool
+
+    # : () { (Integer) -> void } -> WTF8::String
+    # : () -> Enumerator[Integer, WTF8::String]
+    def each_code_point: () { (Integer) -> void } -> WTF8::String
+                       | () -> Enumerator[Integer, WTF8::String]
+
+    # : (WTF8::String | ::String) -> WTF8::String
+    def +: (WTF8::String | ::String) -> WTF8::String
+
+    # : (Integer) -> WTF8::String?
+    # : (Range[Integer]) -> WTF8::String?
+    def []: (Integer) -> WTF8::String?
+          | (Range[Integer]) -> WTF8::String?
+
+    alias slice []
+
+    # : (Range[Integer]) -> WTF8::String
+    def slice_utf16: (Range[Integer]) -> WTF8::String
+
+    # : (WTF8::String | ::String) -> bool
+    def start_with?: (WTF8::String | ::String) -> bool
+
+    # : (WTF8::String | ::String) -> bool
+    def end_with?: (WTF8::String | ::String) -> bool
+
+    # : (?replacement: ::String) -> ::String
+    def to_utf8: (?replacement: ::String) -> ::String
+
+    alias to_s to_utf8
+
+    # : () -> Array[Integer]
+    def to_utf16: () -> Array[Integer]
+
+    # : () -> ::String
+    def to_utf16le: () -> ::String
+
+    # : () -> ::String
+    def to_utf16be: () -> ::String
+
+    # : () -> ::String
+    def to_cesu8: () -> ::String
+
+    # : () -> ::String
+    def to_modified_utf8: () -> ::String
+
+    # : (untyped) -> bool
+    def ==: (untyped) -> bool
+
+    alias eql? ==
+
+    # : () -> Integer
+    def hash: () -> Integer
+
+    # : (untyped) -> Integer?
+    def <=>: (untyped) -> Integer?
+
+    # : () -> ::String
+    def inspect: () -> ::String
+  end
+end

@@ -1,0 +1,15 @@
+# Generated from lib/wtf8/modified_utf8.rb with RBS::Inline
+
+module WTF8
+  module ModifiedUTF8
+    NUL: ::String
+
+    ENCODED_NUL: ::String
+
+    # : (::String) -> ::String
+    def self.encode: (::String) -> ::String
+
+    # : (::String, ?strict: bool) -> ::String
+    def self.decode: (::String, ?strict: bool) -> ::String
+  end
+end

@@ -1,0 +1,16 @@
+/.bundle/
+/tmp/
+/pkg/
+/vendor/bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/spec/reports/
+
+# Types
+/.gem_rbs_collection/
+/.steep/
+
+# Built gems
+*.gem
